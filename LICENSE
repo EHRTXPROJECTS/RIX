@@ -1,0 +1,49 @@
+RIX PROPRIETARY SOFTWARE LICENSE
+Version 1.0
+
+Copyright (c) 2026 D. N. Janardhan Raju
+All rights reserved.
+
+1. GRANT OF LICENSE
+The copyright holder grants the end user a limited, non-exclusive,
+non-transferable license to execute RIX for lawful, authorized security
+testing, defensive security research, bug bounty participation, and
+educational purposes.
+
+2. AUTHORIZED USE ONLY
+RIX may only be used against systems, applications, networks, or assets
+that the user owns or has explicit authorization to test.
+
+3. RESTRICTIONS
+Except where applicable law expressly prohibits such restrictions, the user
+may not:
+- redistribute or republish RIX;
+- sell, rent, lease, sublicense, or commercially redistribute RIX;
+- rebrand RIX or represent it as another product;
+- distribute modified or derivative versions of RIX;
+- reverse engineer, decompile, disassemble, or attempt to recover source code;
+- remove copyright, license, attribution, or ownership notices.
+
+4. NO SOURCE CODE LICENSE
+No source code rights are granted under this license.
+
+5. SECURITY AND LEGAL RESPONSIBILITY
+The user is solely responsible for ensuring that all testing performed with
+RIX is lawful and explicitly authorized.
+
+6. NO WARRANTY
+RIX IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+7. LIMITATION OF LIABILITY
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE
+LIABLE FOR ANY CLAIM, DAMAGES, LOSS, OR OTHER LIABILITY ARISING FROM THE USE
+OR MISUSE OF RIX.
+
+8. TERMINATION
+This license terminates automatically if the user violates these terms.
+
+9. CONTACT
+For redistribution, commercial licensing, integration, or other permissions,
+contact the copyright holder.
